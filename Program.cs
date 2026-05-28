@@ -1,0 +1,17 @@
+﻿//atividade1.executar();
+//atividade2.executar();
+//atividade3.executar();
+//atividade4.executar();
+//avidade5.executar();
+//Atividade4Array.executar();
+//Atividade5Array.Executar();
+//Atividade6Array.Executar();
+//Atividade1Array.Executar();
+//Atividade2Array.Executar();
+//Atividade3Array.Executar();
+//Atividade1Matriz.Executar();
+//Atividade2.Executar();
+//Atividade3.Executar();
+//Atividade4Matriz.Executar();
+//Atividade5Matriz.Executar();
+Atividade6Matriz.Executar();
